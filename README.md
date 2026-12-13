@@ -1,12 +1,21 @@
-# Mochi · 糯米桌宠 1.4.2
+# Mochi · 糯米桌宠 1.4.3
 
-[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.2/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.2/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
+[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.3/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.3/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
 
 推荐 Windows 11 x64 和 .NET Framework 4.8。程序未进行数字签名，Windows 可能提示未知发布者。可用发布页提供的 SHA-256 校验文件。
 
 ## 安装和升级
 
-右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0、1.3.1、1.3.2、1.4.0 和 1.4.1 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0、1.3.1、1.3.2、1.4.0、1.4.1 和 1.4.2 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+
+## 1.4.3 抠图缩放与撤销重做
+
+在「从照片制作桌宠」选择「照片绘 · 原比例抠图」，点「看头部」就能放大到头部选框。
+
+- 鼠标放在想修的地方滚动滚轮，也能用「−」「＋」缩放。范围是全图的 1 到 12 倍。「全图」只恢复视野。
+- 右键或中键拖动画面，也可以按住空格用左键拖动，或选择「移动」。用「笔刷」滑块调整粗细。
+- 选「擦除」或「补回」，按住左键连续涂抹算一笔。左箭头撤销（Ctrl+Z），右箭头重做（Ctrl+Y 或 Ctrl+Shift+Z）。最多保留最近 60 步。「重置」恢复自动抠图，也可以撤销。
+- 缩放和平移不影响记录。换人或重新框选不同的头部范围会重新抠图，开始新的记录。完成后点「加入草稿」，再点「保存更改」应用到桌面。
 
 ## 1.4.2 照片绘更新
 
