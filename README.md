@@ -1,12 +1,16 @@
-# Mochi · 糯米桌宠 1.4.1
+# Mochi · 糯米桌宠 1.4.2
 
-[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.1/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.1/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
+[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.2/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.2/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
 
 推荐 Windows 11 x64 和 .NET Framework 4.8。程序未进行数字签名，Windows 可能提示未知发布者。可用发布页提供的 SHA-256 校验文件。
 
 ## 安装和升级
 
-右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0、1.3.1、1.3.2 和 1.4.0 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0、1.3.1、1.3.2、1.4.0 和 1.4.1 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+
+## 1.4.2 照片绘更新
+
+「照片绘 · 原比例抠图」扩大了头部取样范围，根据头发与周围背景之间的边缘判断两侧轮廓，并沿下颌寻找脸和颈部的分界。旧存档只保留抠出的头部。需要找回漏掉的头发时，请选中角色，点「从照片制作桌宠」重新导入原照，选择「照片绘 · 原比例抠图」，检查预览后点「加入草稿」和「保存更改」。细碎发丝或与背景同色的区域仍可用「补回」「擦除」微调。
 
 ## 五官与发型
 
