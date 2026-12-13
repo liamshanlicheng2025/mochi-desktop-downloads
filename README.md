@@ -1,16 +1,24 @@
-# Mochi · 糯米桌宠 1.3.2
+# Mochi · 糯米桌宠 1.4.0
 
-[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.3.2/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.3.2/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
+[Windows x64 安装版](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.0/Mochi-Setup-x64.exe) · [免安装 ZIP](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases/download/v1.4.0/Mochi-Portable-x64.zip) · [所有版本](https://github.com/liamshanlicheng2025/mochi-desktop-downloads/releases)
 
 推荐 Windows 11 x64 和 .NET Framework 4.8。程序未进行数字签名，Windows 可能提示未知发布者。可用发布页提供的 SHA-256 校验文件。
 
 ## 安装和升级
 
-右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0 和 1.3.1 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+右键托盘图标退出旧版，再打开安装包。支持从官方 1.0.0、1.1.0、1.2.0、1.2.1、1.2.2、1.3.0、1.3.1 和 1.3.2 安装版升级，保留原有角色。请保留安装包，以后要卸载时，先退出桌宠，再运行同版本安装包选择卸载。免安装用户请解压到新目录，运行 Mochi.exe。请勿交替运行新旧版本，以免旧版覆盖新的纹理存档。
+
+## 五官与发型
+
+在「捏脸换装」选「纸片人」，打开顶部的「五官发型」。预览会自动放大，可切换「朝左」「正面」「朝右」，或点「试走」查看动作。
+
+- 「发型图库」可点选 16 款发型。新增前刺、三七分、中分、微分碎盖、背头、自然卷、狼尾和高马尾。发色在「捏脸换装」里调整。
+- 「五官样式」可独立搭配 4 种眉形、5 种眼型、4 种鼻型、4 种嘴型和 4 种耳型，均含原款。还可调整眼尾、眼距、眼睛大小和瞳色。
+- 点「保存更改」应用到桌面。原有角色沿用之前的发型选择和默认五官。新样式仅用于纸片人，不改变三维模型或照片绘。
 
 ## 侧身行走和编辑
 
-纸片人散步、小跑和追逐时从正面转约 40°，双眼可见，头部更贴近衣领，肩膀随步伐轻摆。新版调整了鼻梁、眼窝、脸颊和下颌的明暗。停下回到正面。在预览下方点「试走」，再点一次掉头，点「正面」停止。动漫 Q 版和手办也会转身。
+纸片人散步、小跑和追逐时从正面转约 40°，双眼可见，头部更贴近衣领，肩膀随步伐轻摆。新版收回了侧脸的下巴和嘴唇，头顶和后脑更圆润。停下回到正面。在预览下方点「试走」，再点一次掉头，点「正面」停止。动漫 Q 版和手办也会转身。
 
 工作室修改先在预览显示。点「←」撤销（Ctrl+Z），点「→」重做（Ctrl+Y）。悬停可看提示，变淡表示当前不可用。「重置」回到上次保存的状态，新角色回到创建时的形象。重置也能撤销。点「保存更改」或按 Ctrl+S 后，外观、人设和设置才会生效。切换角色或关闭时会提示处理未保存的内容。召唤、动作演示、拖动、滚轮和桌面右键操作立即生效。
 
